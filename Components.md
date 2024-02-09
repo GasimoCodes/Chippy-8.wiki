@@ -8,16 +8,16 @@ This is the entry point of the program. It applies all json settings, initialize
 # Renderer
 This class handles translating CHIP-8 Screen commands into PyGame surface. 
  
-#### Redraw()
+### Redraw()
 Redraws the screen by resizing from the chip8 buffer
 
-#### clear()
+### clear()
 Clears the screen (Sets all pixels to black)
 
-#### clear()
+### clear()
 Clears the screen (Sets all pixels to black)
 
-#### setPixel(self, x: int, y: int) -> bool
+### setPixel(self, x: int, y: int) -> bool
 XOR's an pixel at a given x,y position. Returns true if a pixel got "erased".
 
 # CPU
