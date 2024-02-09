@@ -1,7 +1,7 @@
 # PyChip8.py
 This is the entry point of the program. It applies all json settings, initializes the runtime and then executes the main game loop.
 
-![Untitled Diagram drawio(1)](https://github.com/GasimoCodes/Chippy-8/assets/22917863/0eadf2f1-5498-42cd-a1a7-96ad5c110a4d)
+![Untitled Diagram drawio(2)](https://github.com/GasimoCodes/Chippy-8/assets/22917863/2ac05a40-2d1a-48ad-8300-cc74d6724249)
 
 
 # Renderer
