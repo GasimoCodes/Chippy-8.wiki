@@ -1,1 +1,0 @@
-This component handles translating CHIP8 Opcodes to python instructions.
